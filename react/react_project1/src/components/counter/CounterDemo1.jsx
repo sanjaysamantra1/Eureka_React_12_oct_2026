@@ -1,26 +1,13 @@
 import { useState } from "react";
-import React from 'react';
 
 export default function CounterDemo1() {
-    console.log('CounterDemo1 is being rendered...'); // Rendering Phase
-    console.log(React);
-    
-    /* var count = 0;  // Local Variable
-    const increment = () => {
-        count = count + 1;  // UI is not re-rendered
-        console.log('Increment...', count);
-    }  */
-   
-
     const [count, setCount] = useState(0);
-    const increment = () => {
-        setCount(val => val + 1); // when state value changes, UI is re-rendered
-    }
 
-    return <>
-        <h1>React Version: {React.version}</h1>
-        <h2>Counter Example</h2>
-        <div>Count: {count}</div>
-        <button onClick={increment}>Increment</button>
-    </>
+    return <div className='col-sm-4 offset-4 border border-3 rounded-3 p-3'>
+        <h3>Counter Example</h3>
+
+        <button className="btn btn-danger" onClick={() => setCount(count - 1)}>Decrement</button>
+        <h2 className='mx-2'>Count:{count}</h2>
+        <button className="btn btn-primary" onClick={() => setCount(count + 1)}>Increment</button>
+    </div>
 }
