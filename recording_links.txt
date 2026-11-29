@@ -149,3 +149,9 @@ Passcode: Uv.5mk$g
 React_day_25_nov_27:
 https://zoom.us/rec/share/LDJijVwJdvF-xpBG0w4jXUi1iky_ZbLvTwKAz6kggfkAhvHC0Rwz89b_4hvCQROA.likOsKIg3Q8yBKdC
 Passcode: jT5#hHJV
+
+React_day_26_nov_28: How to Deploy react Application
+
+React_day_27_nov_29:
+https://zoom.us/rec/share/zDw9bQv2L45MQqluLOCJbl0WY2RxBKsq2ydSvBtk0CS6JkisLyuHY0I7-AYfCt-K.yGIKTMtjcvsDZ_YJ
+Passcode: ^*R3#8Ui
