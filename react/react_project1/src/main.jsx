@@ -10,6 +10,13 @@ import { UserProvider } from './context/userContext.jsx';
 import { ThemeProvider } from './context/themeContext.jsx';
 import { Provider } from 'react-redux';
 import { myStore } from './store/store.js';
+import { ApolloClient, HttpLink, InMemoryCache, gql } from "@apollo/client";
+import { ApolloProvider } from "@apollo/client/react";
+
+const client = new ApolloClient({
+    link: new HttpLink({ uri: "https://countries.trevorblades.com/graphql" }),
+    cache: new InMemoryCache(),
+});
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -17,7 +24,9 @@ createRoot(document.getElementById('root')).render(
       <UserProvider>
         <ThemeProvider>
           <Provider store={myStore}>
-            <App />
+            <ApolloProvider client={client}>
+              <App />
+            </ApolloProvider>
           </Provider>
         </ThemeProvider>
       </UserProvider>

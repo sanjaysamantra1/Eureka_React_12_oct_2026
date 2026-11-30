@@ -2,6 +2,7 @@ import { useContext } from 'react';
 import { UserContext } from '../../context/userContext';
 import { ThemeContext } from '../../context/themeContext';
 import CounterDemo1 from '../counter/CounterDemo1';
+import CountryList from '../graphql/CountryList';
 
 
 export default function Home() {
@@ -17,6 +18,7 @@ export default function Home() {
     {/* <CounterDemo/> */}
     {/* <ToDoList/> */}
     {/* <UseReducerDemo/> */}
-    <CounterDemo1/>
+    {/* <CounterDemo1/> */}
+    <CountryList/>
   </>
 }
