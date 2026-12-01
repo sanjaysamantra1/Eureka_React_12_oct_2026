@@ -8,6 +8,8 @@ import folderInfo from '../assignments/folder_data.json';
 import Folder from '../assignments/Folder';
 import Autocomplete from '../assignments/Autocomplete';
 import TrafficLight from '../assignments/TrafficLight';
+import ShoppingCart from '../assignments/ShoppingCart';
+import OTP from '../assignments/OTP';
 
 
 export default function Home() {
@@ -28,6 +30,8 @@ export default function Home() {
     {/* <StarRating /> */}
     {/* <Folder folderInfo={folderInfo} /> */}
     {/* <Autocomplete/> */}
-    <TrafficLight/>
+    {/* <TrafficLight/> */}
+    {/* <ShoppingCart/> */}
+    <OTP/>
   </>
 }
