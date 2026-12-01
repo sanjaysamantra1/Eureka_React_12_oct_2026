@@ -3,6 +3,11 @@ import { UserContext } from '../../context/userContext';
 import { ThemeContext } from '../../context/themeContext';
 import CounterDemo1 from '../counter/CounterDemo1';
 import CountryList from '../graphql/CountryList';
+import StarRating from '../assignments/StarRating';
+import folderInfo from '../assignments/folder_data.json';
+import Folder from '../assignments/Folder';
+import Autocomplete from '../assignments/Autocomplete';
+import TrafficLight from '../assignments/TrafficLight';
 
 
 export default function Home() {
@@ -12,13 +17,17 @@ export default function Home() {
   const api_url = import.meta.env.VITE_API_URL;
 
   return <>
-    <div>Home-{api_url}</div>
+    <div>Home Component</div>
     {/* <div>Logged in User: {userContext.user.name}</div>
     <div>Theme: {themeContext.theme}</div> */}
     {/* <CounterDemo/> */}
     {/* <ToDoList/> */}
     {/* <UseReducerDemo/> */}
     {/* <CounterDemo1/> */}
-    <CountryList/>
+    {/* <CountryList/> */}
+    {/* <StarRating /> */}
+    {/* <Folder folderInfo={folderInfo} /> */}
+    {/* <Autocomplete/> */}
+    <TrafficLight/>
   </>
 }
