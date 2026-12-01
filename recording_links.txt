@@ -159,3 +159,7 @@ Passcode: ^*R3#8Ui
 React_day_28_nov_30:
 https://zoom.us/rec/share/BqGyr4dbWo5yikXTCjqIlAXdufKXlEaFZYsswtzxv_jKNUd6TtXQXyGona26ub-o.H-eJlkgzstxCsHn2
 Passcode: .j9E*V%@
+
+React_day_29_dec_01:
+https://zoom.us/rec/share/Gbw3i2S25E4PgpSXfH4ZnQY5MZPrmzFJhLyFeJW7l8N8CCdAlSr7LpC8N_c3XT33.Kr5g-XUXJhtw43I2
+Passcode: N+&0JEKO
